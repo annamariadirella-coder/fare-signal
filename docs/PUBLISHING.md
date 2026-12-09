@@ -19,7 +19,7 @@ npm run build
 ```
 
 4. Use GitHub's on-screen instructions to save the folder with Git and send it to the new repo. Git calls these steps **commit** and **push**. Use `main` as the branch name. A branch is one line of saved changes.
-5. Add a short description. You can copy the one in [Show a friend](PRESENTING.md).
+5. Add a short description that explains what your copy does and makes clear that the train data is simulated.
 
 Git ignores `dist/`, extra packages and local environment files. Share the source files, guides and screenshots. Start a fresh Git history; do not copy the history of a private project.
 
