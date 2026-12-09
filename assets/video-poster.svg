@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Fare Signal: a fare alert worth leaving the tab for</title>
+<desc id="desc">A train fare demo with a simulated Telegram chat alert for a made-up fare of €34.90, below a €40 budget. It is not a real Telegram message.</desc>
+<rect width="1280" height="720" rx="28" fill="#f5f3ed"/>
+<path d="M0 622H1280V720H0Z" fill="#e9eee5"/>
+<text x="78" y="78" fill="#26312b" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="1">fare<tspan font-weight="400">signal</tspan><tspan fill="#dc582c">.</tspan></text>
+<text x="80" y="145" fill="#27714b" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CHECK TWICE. TELL ME ONCE.</text>
+<text x="74" y="268" fill="#26312b" font-family="Georgia,serif" font-size="78">A fare worth</text>
+<text x="74" y="355" fill="#26312b" font-family="Georgia,serif" font-size="78">leaving the tab for.</text>
+<text x="80" y="415" fill="#68726a" font-family="Arial,Helvetica,sans-serif" font-size="23">A little train-price watcher, told as an interactive demo.</text>
+<g transform="translate(82 474)">
+<rect width="198" height="48" rx="24" fill="#27714b"/>
+<text x="99" y="31" text-anchor="middle" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="1">2-MINUTE DEMO</text>
+</g>
+<text x="80" y="568" fill="#68726a" font-family="Arial,Helvetica,sans-serif" font-size="17">All trains, prices and messages are simulated.</text>
+<path d="M474 656H1208" fill="none" stroke="#cdd8c9" stroke-width="5"/>
+<path d="M474 656H1208" fill="none" stroke="#dc582c" stroke-width="4" stroke-dasharray="3 14"/>
+<circle cx="542" cy="656" r="13" fill="#f5f3ed" stroke="#27714b" stroke-width="5"/>
+<circle cx="1160" cy="656" r="13" fill="#dc582c"/>
+<g transform="translate(664 76)">
+<rect width="538" height="536" rx="28" fill="#dce8f0" stroke="#b8ccd9" stroke-width="2"/>
+<path d="M28 0H510Q538 0 538 28V102H0V28Q0 0 28 0Z" fill="#517da2"/>
+<circle cx="52" cy="51" r="28" fill="#79b9df"/>
+<path d="M36 51L71 36L61 68L51 56L36 51Z" fill="#fff"/>
+<text x="96" y="47" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700">Fare Signal</text>
+<text x="96" y="73" fill="#dceaf5" font-family="Arial,Helvetica,sans-serif" font-size="15">bot · simulated chat</text>
+<rect x="176" y="121" width="186" height="29" rx="15" fill="#8fa8b8"/>
+<text x="269" y="141" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="14">14 March · demo</text>
+<path d="M120 166H502Q516 166 516 180V235Q516 249 502 249H120Q106 249 106 235V180Q106 166 120 166Z" fill="#d9f5c5"/>
+<text x="128" y="201" fill="#294b33" font-family="Arial,Helvetica,sans-serif" font-size="17">Tell me when it's below €40.</text>
+<text x="437" y="230" fill="#61925e" font-family="Arial,Helvetica,sans-serif" font-size="12">08:00 ✓✓</text>
+<path d="M38 270H493Q507 270 507 284V477Q507 491 493 491H38Q24 491 24 477V284Q24 270 38 270Z" fill="#fff"/>
+<text x="51" y="307" fill="#2682b9" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Fare Signal</text>
+<rect x="375" y="286" width="108" height="25" rx="12" fill="#e6f4fb"/>
+<text x="429" y="303" text-anchor="middle" fill="#2682b9" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">DEMO ALERT</text>
+<text x="51" y="352" fill="#25352e" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">A train is below your budget!</text>
+<text x="49" y="414" fill="#25352e" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="700">€34.90</text>
+<text x="52" y="443" fill="#536f81" font-family="Arial,Helvetica,sans-serif" font-size="16">below your €40 limit · checked twice</text>
+<path d="M52 458H480" stroke="#e5ebee" stroke-width="2"/>
+<text x="52" y="480" fill="#25352e" font-family="Arial,Helvetica,sans-serif" font-size="15">NF 208 · direct · 15:38 → 18:16</text>
+</g>
+<text x="943" y="589" text-anchor="middle" fill="#517da2" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1">MADE-UP FARE · NO REAL MESSAGE SENT</text>
+</svg>
