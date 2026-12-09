@@ -88,6 +88,14 @@ The tests check the train, price limit, matching reads, duplicate alerts and unc
 
 [![Automatic checks](https://github.com/annamariadirella-coder/fare-signal/actions/workflows/ci.yml/badge.svg)](https://github.com/annamariadirella-coder/fare-signal/actions/workflows/ci.yml)
 
+## Project documentation
+
+- [The full story: problem, choices and outcome](docs/CASE_STUDY.md)
+- [The journey from search to message](docs/JOURNEY.md)
+- [How the code works](docs/ARCHITECTURE.md) and [what I checked](docs/QA.md)
+- [How to publish a copy](docs/PUBLISHING.md)
+- [How to contribute](CONTRIBUTING.md) · [security](SECURITY.md) · [code of conduct](CODE_OF_CONDUCT.md)
+
 ## Run the demo on your computer
 
 You need **Node.js 22 or newer**.
@@ -110,12 +118,15 @@ If you’re on Windows and `git` or `npm` isn’t recognised, install [Git for W
 | `npm run build` | Builds the site into `dist/` |
 | `npm run standalone` | Creates a single-file demo |
 
-## Read more
 
-- [The full story: problem, choices and outcome](docs/CASE_STUDY.md)
-- [The journey from search to message](docs/JOURNEY.md)
-- [How the code works](docs/ARCHITECTURE.md) and [what I checked](docs/QA.md)
-- [How to present it](docs/PRESENTING.md) and [publish a copy](docs/PUBLISHING.md)
-- [How to contribute](CONTRIBUTING.md) · [security](SECURITY.md) · [code of conduct](CODE_OF_CONDUCT.md)
+## Notes & credits
 
-The project uses the [MIT license](LICENSE). It is not affiliated with Telegram or a railway company. Demo prices and messages are simulated.
+- **Code licence:** [MIT](LICENSE).
+- **Demo:** Trains, fares, clocks and chat messages are simulated. The project is not affiliated with Telegram or a railway company.
+
+<div align="center">
+
+**Thanks for taking a look.**<br>
+[🚆 Try the Fare Signal demo](https://annamariadirella-coder.github.io/fare-signal/)
+
+</div>
