@@ -118,7 +118,6 @@ If you’re on Windows and `git` or `npm` isn’t recognised, install [Git for W
 | `npm run build` | Builds the site into `dist/` |
 | `npm run standalone` | Creates a single-file demo |
 
-
 ## Notes & credits
 
 - **Code licence:** [MIT](LICENSE).
